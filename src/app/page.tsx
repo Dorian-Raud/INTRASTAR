@@ -54,22 +54,22 @@ const services = [
 
 const howSteps = [
   {
-    num: "1",
+    num: "01",
     title: "Vous envoyez vos factures",
     text: "Chaque mois, vous nous transmettez par e-mail vos factures d'achats et de ventes intra-UE, ou un export de votre logiciel.",
   },
   {
-    num: "2",
+    num: "02",
     title: "Nous contrôlons vos données",
     text: "Numéros de TVA intracommunautaire, nomenclature des produits (NC8), poids, pays et régimes : chaque ligne est vérifiée.",
   },
   {
-    num: "3",
+    num: "03",
     title: "Nous déposons sur Prodouane",
     text: "Votre EMEBI et votre état récapitulatif TVA sont déposés sur le portail des douanes (ex-Prodouane, service DEBWEB2), avant la date limite.",
   },
   {
-    num: "4",
+    num: "04",
     title: "Vous recevez vos justificatifs",
     text: "L'état récapitulatif en PDF et l'accusé de dépôt des douanes vous sont envoyés, à conserver en cas de contrôle.",
   },
