@@ -4,14 +4,14 @@ import Link from "next/link";
 import StatsSection from "@/components/StatsSection";
 import CtaBand from "@/components/CtaBand";
 import { pageMetadata } from "@/lib/seo";
-import { site } from "@/lib/site";
 import officeImg from "../../public/office.png";
 import aboutPortraitImg from "../../public/DSCF0082.jpg";
 import aboutLandscapeImg from "../../public/DSCF0118.jpg";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Intrastar — Déclaration EMEBI (ex-DEB) & état récapitulatif TVA",
-  description: site.description,
+  title: "EMEBI (ex-DEB) : déclaration externalisée & état récapitulatif TVA | Intrastar",
+  description:
+    "Externalisez votre EMEBI (ex-DEB) et votre état récapitulatif TVA : établissement et dépôt mensuel, régularisation des périodes précédentes, conseil. Devis gratuit sous 48 h.",
   path: "/",
   absoluteTitle: true,
 });
@@ -147,7 +147,9 @@ export default function Home() {
           <h2 className="a-h2">Trois services pour une conformité totale</h2>
           <p className="a-secsub">
             Du conseil ponctuel à l&apos;externalisation complète de vos déclarations, nous nous
-            adaptons à vos volumes et à votre organisation.
+            adaptons à vos volumes et à votre organisation. Des mois non déclarés ou des erreurs à corriger ?
+            Nous prenons aussi en charge la <Link href="/regularisation-emebi">régularisation de vos périodes
+            précédentes</Link>.
           </p>
         </div>
         <div className="a-cards">

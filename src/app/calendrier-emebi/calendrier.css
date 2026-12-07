@@ -112,3 +112,18 @@
     padding: 12px 14px;
   }
 }
+
+/* Page régularisation : sous-titres et listes dans le même style que le texte */
+.cal-h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 24px 0 8px;
+}
+
+ul.cal-p {
+  padding-left: 22px;
+}
+
+ul.cal-p li {
+  margin: 0 0 8px;
+}

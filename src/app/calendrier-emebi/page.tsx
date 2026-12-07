@@ -84,7 +84,8 @@ export default function CalendrierEmebi() {
             <p className="cal-p">
               Plusieurs dates limites tombent un samedi : anticipez votre dépôt pour éviter un oubli en fin de
               semaine. En cas de retard, des sanctions sont prévues — elles sont détaillées dans notre{" "}
-              <Link href="/faq">FAQ EMEBI</Link>.
+              <Link href="/faq">FAQ EMEBI</Link>. Des mois ont été oubliés ? Voyez comment{" "}
+              <Link href="/regularisation-emebi">régulariser votre EMEBI</Link>.
             </p>
           </div>
         </div>

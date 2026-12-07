@@ -85,6 +85,13 @@ function getGroups(): FaqGroup[] {
           ],
         },
         {
+          q: "Comment régulariser des mois EMEBI non déclarés ou erronés ?",
+          a: [
+            "Chaque mois manquant doit faire l'objet d'une réponse complémentaire, et les réponses erronées se corrigent ou se suppriment en ligne, pour l'année en cours et les deux années précédentes. Une correction n'est obligatoire qu'au-delà de certains seuils (8 000 € de variation de valeur par ligne, ou 16 000 € de valeur pour les autres données).",
+            "Tout le détail est sur notre page régularisation EMEBI.",
+          ],
+        },
+        {
           q: "Où se fait le dépôt ?",
           a: [
             "Le dépôt se fait en ligne sur douane.gouv.fr, dans le service « Échanges intra-UE de biens » (DEBWEB2), avec le compte de l'entreprise sur le portail des douanes (anciennement Prodouane). Quand vous externalisez, c'est Intrastar qui s'en charge.",
@@ -144,6 +151,7 @@ function getJsonLd(groups: FaqGroup[]) {
 const links: { text: string; href: string }[] = [
   { text: "douane.gouv.fr", href: "https://www.douane.gouv.fr/service-en-ligne/echanges-intra-ue-de-biens-debweb2-ex-deb" },
   { text: "calendrier EMEBI", href: "/calendrier-emebi" },
+  { text: "régularisation EMEBI", href: "/regularisation-emebi" },
 ];
 
 function renderParagraph(text: string) {
