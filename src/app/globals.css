@@ -280,14 +280,15 @@ button {
   margin: 0;
 }
 
-/* Lien vers le guide EMEBI, sous le texte du bandeau */
-.a-band-text + .a-band-text {
-  margin-top: 14px;
+/* Bouton vers le guide EMEBI, sous le texte du bandeau */
+.a-band-cta {
+  margin-top: 24px;
 }
 
-.a-band-text a {
-  color: #7fd6cb;
-  font-weight: 600;
+.a-band-cta .a-btn {
+  font-weight: 700;
+  line-height: 1.3;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
 }
 
 .a-flow {
@@ -873,14 +874,25 @@ button {
     justify-content: center;
   }
 
-  /* Corps de texte : justifié sur mobile (pas les cartes) */
+  /* Corps de texte : aligné à gauche sur mobile (le justifié creuse des
+     trous entre les mots sur les écrans étroits) */
   .a-lead,
   .a-secsub,
   .a-band-text,
   .a-prose,
   .a-ph-sub,
   .a-step-t {
-    text-align: justify;
+    text-align: left;
+  }
+
+  .a-band-cta {
+    display: flex;
+    justify-content: center;
+  }
+
+  .a-band-cta .a-btn {
+    font-size: 14px;
+    padding: 13px 16px;
   }
 
   .a-about-img {

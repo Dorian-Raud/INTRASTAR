@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image, { getImageProps } from "next/image";
 import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import StatsSection from "@/components/StatsSection";
 import CtaBand from "@/components/CtaBand";
 import { pageMetadata } from "@/lib/seo";
@@ -126,9 +127,12 @@ export default function Home() {
               Nous prenons en charge l&apos;intégralité
               de la démarche, du volet statistique aux formalités <strong>douanières</strong>, pour que vous restiez concentré sur votre activité.
             </p>
-            <p className="a-band-text">
-              <Link href="/emebi">Tout comprendre sur l&apos;EMEBI et la DEB</Link>
-            </p>
+            <div className="a-band-cta">
+              <Link href="/emebi" className="a-btn a-btn-white">
+                Tout comprendre sur l&apos;EMEBI et la DEB
+                <ArrowRight size={18} aria-hidden="true" />
+              </Link>
+            </div>
           </div>
           <div className="a-flow">
             {flows.map((flow) => (
