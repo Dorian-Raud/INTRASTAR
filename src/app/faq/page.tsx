@@ -149,7 +149,7 @@ function getJsonLd(groups: FaqGroup[]) {
 
 // Liens insérés dans les réponses : le texte reste brut pour le JSON-LD.
 const links: { text: string; href: string }[] = [
-  { text: "douane.gouv.fr", href: "https://www.douane.gouv.fr/service-en-ligne/echanges-intra-ue-de-biens-debweb2-ex-deb" },
+  { text: "douane.gouv.fr", href: "https://www.douane.gouv.fr/services-en-ligne/echanges-intra-ue-de-biens-debweb2-ex-deb" },
   { text: "calendrier EMEBI", href: "/calendrier-emebi" },
   { text: "régularisation EMEBI", href: "/regularisation-emebi" },
 ];

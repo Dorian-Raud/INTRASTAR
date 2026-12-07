@@ -7,9 +7,9 @@ import { calendar2026, calendar2027, formatDue, formatMonth, type Deadline } fro
 import "./calendrier.css";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Calendrier EMEBI 2027 : dates limites de dépôt",
+  title: "Calendrier DEB / EMEBI 2027 : dates limites de dépôt officielles",
   description:
-    "Dates limites de dépôt de l'EMEBI 2027 et 2026, mois par mois : le 10e jour ouvrable du mois suivant, hors jours fériés, selon la notice des douanes.",
+    "Calendrier officiel 2027 de la DEB (EMEBI, Intrastat) et de l'état récapitulatif TVA : toutes les dates limites de dépôt, mois par mois, publiées par les douanes.",
   path: "/calendrier-emebi",
 });
 
@@ -45,8 +45,8 @@ export default function CalendrierEmebi() {
       <PageHero
         breadcrumb={{ name: "Calendrier EMEBI", path: "/calendrier-emebi" }}
         eyebrow="Calendrier EMEBI"
-        title="Calendrier EMEBI 2027 : les dates limites de dépôt"
-        sub="Mois par mois, les dates limites pour déposer votre réponse à l'EMEBI sur douane.gouv.fr."
+        title="Calendrier EMEBI (ex-DEB) 2027 : les dates limites de dépôt"
+        sub="Mois par mois, les dates limites officielles pour déposer votre EMEBI et votre état récapitulatif TVA sur douane.gouv.fr."
       />
 
       <section className="cal-sec">
@@ -64,21 +64,43 @@ export default function CalendrierEmebi() {
             </p>
           </div>
 
-          <h2 className="cal-h2">Calendrier EMEBI 2027</h2>
+          <div className="cal-rule">
+            <h2 className="cal-h2">DEB, EMEBI, Intrastat, état récapitulatif TVA : un seul calendrier</h2>
+            <p className="cal-p">
+              Depuis 2022, l&apos;ancienne <strong>DEB</strong> (déclaration d&apos;échanges de biens) est remplacée
+              par deux obligations : l&apos;<strong>EMEBI</strong>, volet statistique (le nom français de
+              l&apos;<strong>Intrastat</strong> européen), et l&apos;<strong>état récapitulatif TVA</strong>, volet
+              fiscal. Les deux suivent exactement les mêmes dates limites : le calendrier ci-dessous vaut donc aussi
+              bien pour votre « DEB » que pour votre déclaration Intrastat 2027.
+            </p>
+          </div>
+
+          <h2 className="cal-h2">Calendrier EMEBI et DEB 2027</h2>
           <p className="cal-note">
-            Dates calculées selon la règle de la notice officielle des douanes. Le calendrier officiel 2027 sera publié
-            par les douanes en fin d&apos;année : nous mettrons cette page à jour si une date diffère.
+            Dates officielles publiées par les douanes le 3 décembre 2026 :{" "}
+            <a href="https://www.douane.gouv.fr/fiche/calendrier-des-reponses-lenquete-mensuelle-statistique-sur-les-echanges-de-biens-intra-ue" target="_blank" rel="noopener noreferrer">
+              calendrier EMEBI
+            </a>{" "}
+            et{" "}
+            <a href="https://www.douane.gouv.fr/fiche/calendrier-des-declarations-relatives-letat-recapitulatif-tva-et-aux-des" target="_blank" rel="noopener noreferrer">
+              calendrier de l&apos;état récapitulatif TVA
+            </a>{" "}
+            sur douane.gouv.fr.
           </p>
           <CalendarTable rows={calendar2027} caption="Dates limites de dépôt de l'EMEBI en 2027" />
 
-          <h2 className="cal-h2">Calendrier EMEBI 2026</h2>
+          <h2 className="cal-h2">Calendrier EMEBI et DEB 2026</h2>
           <p className="cal-note">Dates officielles de la notice EMEBI des douanes (version du 19 décembre 2025).</p>
           <CalendarTable rows={calendar2026} caption="Dates limites de dépôt de l'EMEBI en 2026" />
 
           <div className="cal-rule">
             <h2 className="cal-h2">Bon à savoir</h2>
             <p className="cal-p">
-              Seule la date d&apos;<strong>enregistrement définitif</strong>{" "}de la réponse compte : une déclaration
+              Le dépôt se fait sur le service en ligne des douanes{" "}
+              <a href="https://www.douane.gouv.fr/services-en-ligne/echanges-intra-ue-de-biens-debweb2-ex-deb" target="_blank" rel="noopener noreferrer">
+                Échanges intra-UE de biens (DEBWEB2)
+              </a>
+              . Seule la date d&apos;<strong>enregistrement définitif</strong>{" "}de la réponse compte : une déclaration
               simplement stockée dans le service en ligne n&apos;est pas considérée comme déposée.
             </p>
             <p className="cal-p">

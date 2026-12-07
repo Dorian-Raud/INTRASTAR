@@ -44,7 +44,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${site.url}/mentions-legales`,
-      lastModified: new Date("2026-07-04"),
+      lastModified: new Date("2026-12-07"),
       changeFrequency: "yearly",
       priority: 0.2,
     },

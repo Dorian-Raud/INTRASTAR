@@ -7,9 +7,8 @@ export type Deadline = {
   due: string;
 };
 
-// 2027 : calculé avec la règle de la notice (10e jour ouvrable, du lundi au
-// samedi, hors jours fériés), qui retrouve exactement les dates 2026. À
-// remplacer par le calendrier officiel dès sa publication par les douanes.
+// 2027 : calendrier officiel publié par les douanes le 3 décembre 2026 (identique
+// pour l'EMEBI et l'état récapitulatif TVA).
 export const calendar2027: Deadline[] = [
   { month: "2027-01", due: "2027-02-11" },
   { month: "2027-02", due: "2027-03-11" },

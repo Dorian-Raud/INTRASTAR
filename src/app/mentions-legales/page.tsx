@@ -21,26 +21,20 @@ export default function MentionsLegales() {
 
       <section className="legal-sec">
         <div className="legal-wrap">
-          <p className="legal-updated">Dernière mise à jour : 4 juillet 2026</p>
-
-          <div className="legal-note">
-            <strong>Immatriculation en cours.</strong>{" "}Intrastar est en cours
-            d&apos;immatriculation auprès de l&apos;INSEE. Le numéro SIREN/SIRET et le régime de
-            TVA applicable seront ajoutés à cette page dès leur attribution.
-          </div>
+          <p className="legal-updated">Dernière mise à jour : 7 décembre 2026</p>
 
           <div className="legal-block">
             <h2 className="legal-h2">1. Éditeur du site</h2>
             <p className="legal-p">
               Le présent site est édité par <strong>Intrastar</strong>, micro-entreprise
-              (entreprise individuelle) en cours d&apos;immatriculation au Registre National des
-              Entreprises.
+              (entreprise individuelle) immatriculée au Registre National des Entreprises.
             </p>
             <ul className="legal-list">
               <li>Nom commercial : Intrastar</li>
               <li>Représentée par : Raud Dorian</li>
               <li>Siège social : 59, rue de Ponthieu, Bureau 326, 75008 Paris, France</li>
-              <li>SIRET : 10889113600013</li>
+              <li>SIRET : 108 891 136 00013</li>
+              <li>TVA non applicable, article 293 B du CGI</li>
               <li>
                 Email :{" "}
                 <a href="mailto:contact@intrastar.fr">contact@intrastar.fr</a>

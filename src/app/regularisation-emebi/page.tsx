@@ -142,7 +142,11 @@ export default function RegularisationEmebi() {
             <p className="cal-p">
               Tout mouvement de marchandises non déclaré dans les délais doit faire l&apos;objet d&apos;une{" "}
               <strong>réponse complémentaire</strong>. Concrètement, il faut reconstituer chaque mois manquant à partir
-              des factures d&apos;achat ou de vente, puis déposer une réponse par mois sur douane.gouv.fr.
+              des factures d&apos;achat ou de vente, puis déposer une réponse par mois sur le service en ligne{" "}
+              <a href="https://www.douane.gouv.fr/services-en-ligne/echanges-intra-ue-de-biens-debweb2-ex-deb" target="_blank" rel="noopener noreferrer">
+                DEBWEB2 de douane.gouv.fr
+              </a>
+              .
             </p>
             <p className="cal-p">
               Le service en ligne accepte les réponses de <strong>l&apos;année en cours et des deux années
@@ -157,7 +161,11 @@ export default function RegularisationEmebi() {
 
           <h2 className="cal-h2">Corriger une réponse déjà déposée : les seuils</h2>
           <p className="cal-p">
-            Toutes les erreurs n&apos;imposent pas une correction. La notice des douanes fixe des seuils par ligne :
+            Toutes les erreurs n&apos;imposent pas une correction. La{" "}
+            <a href="https://www.douane.gouv.fr/fiche/reglementation-sur-la-reponse-lenquete-mensuelle-statistique-sur-les-echanges-de-biens-intra" target="_blank" rel="noopener noreferrer">
+              réglementation EMEBI des douanes
+            </a>{" "}
+            fixe des seuils par ligne :
           </p>
           <div className="cal-table-wrap">
             <table className="cal-table">
