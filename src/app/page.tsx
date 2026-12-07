@@ -126,6 +126,9 @@ export default function Home() {
               Nous prenons en charge l&apos;intégralité
               de la démarche, du volet statistique aux formalités <strong>douanières</strong>, pour que vous restiez concentré sur votre activité.
             </p>
+            <p className="a-band-text">
+              <Link href="/emebi">Tout comprendre sur l&apos;EMEBI et la DEB</Link>
+            </p>
           </div>
           <div className="a-flow">
             {flows.map((flow) => (

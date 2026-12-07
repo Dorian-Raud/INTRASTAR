@@ -280,6 +280,16 @@ button {
   margin: 0;
 }
 
+/* Lien vers le guide EMEBI, sous le texte du bandeau */
+.a-band-text + .a-band-text {
+  margin-top: 14px;
+}
+
+.a-band-text a {
+  color: #7fd6cb;
+  font-weight: 600;
+}
+
 .a-flow {
   display: flex;
   flex-direction: column;

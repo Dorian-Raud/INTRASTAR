@@ -71,7 +71,8 @@ export default function CalendrierEmebi() {
               par deux obligations : l&apos;<strong>EMEBI</strong>, volet statistique (le nom français de
               l&apos;<strong>Intrastat</strong> européen), et l&apos;<strong>état récapitulatif TVA</strong>, volet
               fiscal. Les deux suivent exactement les mêmes dates limites : le calendrier ci-dessous vaut donc aussi
-              bien pour votre « DEB » que pour votre déclaration Intrastat 2027.
+              bien pour votre « DEB » que pour votre déclaration Intrastat 2027. Pour le détail des obligations, lisez
+              notre <Link href="/emebi">guide EMEBI (ex-DEB)</Link>.
             </p>
           </div>
 

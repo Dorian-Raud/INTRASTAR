@@ -43,7 +43,7 @@ function getGroups(): FaqGroup[] {
           q: "Qu'est-ce que l'EMEBI ?",
           a: [
             "L'EMEBI est l'enquête statistique mensuelle sur les échanges de biens intra-Union européenne. Depuis janvier 2022, elle remplace le volet statistique de l'ancienne DEB (déclaration d'échanges de biens) et recense les mouvements physiques de marchandises entre la France et les autres États membres.",
-            "Le volet fiscal de l'ancienne DEB est devenu l'état récapitulatif TVA, une déclaration distincte.",
+            "Le volet fiscal de l'ancienne DEB est devenu l'état récapitulatif TVA, une déclaration distincte. Pour aller plus loin, lisez notre guide EMEBI et DEB.",
           ],
         },
         {
@@ -151,6 +151,7 @@ function getJsonLd(groups: FaqGroup[]) {
 const links: { text: string; href: string }[] = [
   { text: "douane.gouv.fr", href: "https://www.douane.gouv.fr/services-en-ligne/echanges-intra-ue-de-biens-debweb2-ex-deb" },
   { text: "calendrier EMEBI", href: "/calendrier-emebi" },
+  { text: "guide EMEBI et DEB", href: "/emebi" },
   { text: "régularisation EMEBI", href: "/regularisation-emebi" },
 ];
 
