@@ -141,7 +141,7 @@ export default function EmebiPage() {
           <div className="cal-rule">
             <h2 className="cal-h2">De la DEB à l&apos;EMEBI : ce qui a changé en 2022</h2>
             <p className="cal-p">
-              Jusqu&apos;en 2021, les entreprises déposaient une <strong>DEB</strong> (déclaration d&apos;échanges
+              Jusqu&apos;en 2021, les entreprises déposaient une <strong>DEB</strong>{" "}(déclaration d&apos;échanges
               de biens) qui réunissait deux volets. Depuis le mois de janvier 2022, ils sont séparés :
             </p>
             <ul className="cal-p">
@@ -165,7 +165,7 @@ export default function EmebiPage() {
 
           <h2 className="cal-h2">EMEBI ou état récapitulatif TVA : les différences</h2>
           <div className="cal-table-wrap">
-            <table className="cal-table">
+            <table className="cal-table cal-table-stack">
               <caption className="cal-caption">Comparaison de l&apos;EMEBI et de l&apos;état récapitulatif TVA</caption>
               <thead>
                 <tr>
@@ -178,8 +178,8 @@ export default function EmebiPage() {
                 {comparison.map(({ label, emebi, tva }) => (
                   <tr key={label}>
                     <th scope="row">{label}</th>
-                    <td>{emebi}</td>
-                    <td>{tva}</td>
+                    <td data-label="EMEBI">{emebi}</td>
+                    <td data-label="État récapitulatif TVA">{tva}</td>
                   </tr>
                 ))}
               </tbody>

@@ -49,13 +49,13 @@ export default function QuiSommesNous() {
             <h2>Notre histoire</h2>
             <p>
               Après plus de cinq années passées au cœur des déclarations
-              d'échanges de biens, au service d'entreprises industrielles
+              d&apos;échanges de biens, au service d&apos;entreprises industrielles
               et de cabinets comptables, le constat était simple :
-              l'EMEBI reste une obligation chronophage et mal maîtrisée,
-              source d'erreurs et de stress chaque mois.
+              l&apos;EMEBI reste une obligation chronophage et mal maîtrisée,
+              source d&apos;erreurs et de stress chaque mois.
             </p>
             <p>
-              Nous avons créé cette structure pour en faire l'inverse :
+              Nous avons créé cette structure pour en faire l&apos;inverse :
               une démarche fluide, fiable et déléguée, où vous gardez
               la visibilité sans la charge. Un seul interlocuteur,
               qui connaît vos flux et anticipe les échéances.

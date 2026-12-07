@@ -67,7 +67,7 @@ export default function CalendrierEmebi() {
           <div className="cal-rule">
             <h2 className="cal-h2">DEB, EMEBI, Intrastat, état récapitulatif TVA : un seul calendrier</h2>
             <p className="cal-p">
-              Depuis 2022, l&apos;ancienne <strong>DEB</strong> (déclaration d&apos;échanges de biens) est remplacée
+              Depuis 2022, l&apos;ancienne <strong>DEB</strong>{" "}(déclaration d&apos;échanges de biens) est remplacée
               par deux obligations : l&apos;<strong>EMEBI</strong>, volet statistique (le nom français de
               l&apos;<strong>Intrastat</strong> européen), et l&apos;<strong>état récapitulatif TVA</strong>, volet
               fiscal. Les deux suivent exactement les mêmes dates limites : le calendrier ci-dessous vaut donc aussi

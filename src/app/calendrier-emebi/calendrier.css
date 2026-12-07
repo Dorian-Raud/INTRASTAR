@@ -127,3 +127,39 @@ ul.cal-p {
 ul.cal-p li {
   margin: 0 0 8px;
 }
+
+/* Tableau comparatif à 3 colonnes : empilé en cartes sur mobile pour ne pas
+   être coupé (chaque cellule reprend l'intitulé de sa colonne). */
+@media (max-width: 640px) {
+  .cal-table-stack thead {
+    display: none;
+  }
+
+  .cal-table-stack,
+  .cal-table-stack tbody,
+  .cal-table-stack tr,
+  .cal-table-stack th,
+  .cal-table-stack td {
+    display: block;
+    width: 100%;
+  }
+
+  .cal-table-stack tbody th {
+    padding-bottom: 4px;
+  }
+
+  .cal-table-stack tbody td {
+    padding-top: 6px;
+    padding-bottom: 6px;
+  }
+
+  .cal-table-stack tbody td:last-child {
+    padding-bottom: 14px;
+  }
+
+  .cal-table-stack td::before {
+    content: attr(data-label) " : ";
+    font-weight: 600;
+    color: var(--color-ink);
+  }
+}

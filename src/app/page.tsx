@@ -91,7 +91,7 @@ export default function Home() {
           <div className="a-eyebrow">EMEBI · État récapitulatif TVA</div>
           <h1 className="a-h1">Déclaration EMEBI et état récapitulatif TVA, gérés de A à Z.</h1>
           <p className="a-lead">
-            Conseil, établissement et transmission de votre <strong>EMEBI</strong> — à l&apos;Introduction comme à
+            Conseil, établissement et transmission de votre <strong>EMEBI</strong>{" "}— à l&apos;Introduction comme à
             l&apos;Expédition — et de votre <strong>état récapitulatif TVA</strong>. En toute conformité, sans y passer
             vos journées.
           </p>
